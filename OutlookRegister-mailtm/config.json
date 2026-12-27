@@ -1,0 +1,31 @@
+{
+  "email_suffix": "@hotmail.com",
+  "headless": false,
+  "bot_protection_wait": 15,
+  "max_captcha_retries": 7,
+  "captcha_strategy": 0,
+  "concurrent_flows": 3,
+  "tasks": 3,
+  "success_tasks": null,
+  "batch_success_limit": 300,
+  "proxy": {
+    "mode": "single",
+    "type": "http",
+    "host": "192.168.42.78",
+    "single_port": 808,
+    "port_start": 24000,
+    "port_end": 24005,
+    "max_per_proxy": 20
+  },
+  "oauth2": {
+    "enable_oauth2": true,
+    "client_id": "9e5f94bc-e8a4-4e73-b8be-63364c29d753",
+    "redirect_url": "http://localhost",
+    "Scopes": ["offline_access", "https://graph.microsoft.com/.default"]
+  },
+  "temp_mail": {
+    "enabled": true,
+    "code_timeout": 120,
+    "poll_interval": 1
+  }
+}
